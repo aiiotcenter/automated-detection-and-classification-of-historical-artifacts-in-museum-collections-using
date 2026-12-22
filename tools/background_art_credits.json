@@ -1,0 +1,35 @@
+[
+ {
+  "key": "cabanel",
+  "work": "Alexandre Cabanel, The Fallen Angel, 1847, Musée Fabre",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexandre_Cabanel_-_Fallen_Angel.jpg"
+ },
+ {
+  "key": "giordano",
+  "work": "Luca Giordano, The Fall of the Rebel Angels, c. 1666, Kunsthistorisches Museum Vienna",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Luca_Giordano_-_The_Fall_of_the_Rebel_Angels_-_Google_Art_Project.jpg"
+ },
+ {
+  "key": "athena",
+  "work": "Athens, silver tetradrachm, 454-404 BC, head of Athena; Staatliche Münzsammlung München",
+  "licence": "CC BY-SA 4.0",
+  "author": "ArchaiOptix",
+  "page": "https://commons.wikimedia.org/wiki/File:Athens_-_454-404_BC_-_silver_tetradrachm_-_head_of_Athena_-_owl_-_M%C3%BCnchen_SMS.jpg"
+ },
+ {
+  "key": "arethusa",
+  "work": "Syracuse, silver decadrachm of Arethusa, 405-400 BC",
+  "licence": "CC0",
+  "author": "American Numismatic Society",
+  "page": "https://commons.wikimedia.org/wiki/File:Silver_decadrachm_of_Arethusa,_minted_in_Syracuse_(405-400_BCE).jpg"
+ },
+ {
+  "key": "zeus",
+  "work": "Elis (Olympia), silver stater, 421-365 BC, head of Zeus; Münzkabinett Berlin",
+  "licence": "CC BY-SA 4.0",
+  "author": "ArchaiOptix",
+  "page": "https://commons.wikimedia.org/wiki/File:Elis-Olympia_-_421-365_BC_-_silver_stater_-_head_of_Zeus_-_thunderbolt_-_Berlin_MK_AM.jpg"
+ }
+]

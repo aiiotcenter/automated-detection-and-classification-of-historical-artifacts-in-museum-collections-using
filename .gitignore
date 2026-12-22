@@ -1,0 +1,19 @@
+# Weights and models (kept private)
+*.pt
+*.pth
+*.onnx
+*.engine
+weights/
+
+# Datasets
+/Edata/
+/Tdata/
+/Pdata/
+datasets/
+
+# Build output
+node_modules/
+dist/
+__pycache__/
+.venv/
+.env
